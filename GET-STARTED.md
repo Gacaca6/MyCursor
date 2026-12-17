@@ -89,6 +89,11 @@ needs no internet and uses no mobile data. This works on iPhone. **Many Android
 phones cannot open the touchpad code on the offline Wi-Fi yet**; a fix is being
 built. Until then, put the Android phone on the same Wi-Fi as the computer.
 
+**The computer's Wi-Fi also shares its internet.** When the computer is online,
+a phone on MyCursor's Wi-Fi can browse through it too: handy in a room where the
+router's signal is weak but the computer's is fine. Turn it off in **Settings ›
+Share this PC's internet**.
+
 **Android phones** can also use **Bluetooth**: on the computer open **Bluetooth**
 and follow the steps once.
 
