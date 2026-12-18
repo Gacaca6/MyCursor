@@ -125,6 +125,17 @@ so the signal is strong even where the Wi-Fi is not.
   while it runs so the real pointer shows, and switches it back when you quit.
   On keyboards with a number pad, with Num Lock off the number keys move the
   pointer while MyCursor runs.
+- **Phones on MyCursor's Wi-Fi get no internet** (the touchpad works, websites
+  do not open, and the computer window says Windows is not giving phones
+  internet): another network on the computer has taken Windows' internet
+  sharing, usually **WSL** (Linux on Windows) or Hyper-V. For WSL, open
+  `%USERPROFILE%\.wslconfig` in Notepad (create it if missing), add the two
+  lines below, save, then restart the computer:
+
+  ```
+  [wsl2]
+  networkingMode=mirrored
+  ```
 - **Bluetooth says it did not start:** close other MyCursor windows, or turn
   Bluetooth off and on in Windows settings.
 - **Need help?** Send the file `%LOCALAPPDATA%\MyCursor\mycursor.log`
